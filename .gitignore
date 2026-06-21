@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Cachés de pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos de VS Code
+.vscode/
+
+# Cobertura de tests (si algún día la usas)
+.coverage
+htmlcov/
