@@ -18,7 +18,7 @@ t, x, vx, ax = run_simulation(
     curve_second=tanh_curve_second
 )
 
-# Reducir frames
+# Reducir cantidad de cuadros
 t_anim = t[::20]
 x_anim = x[::20]
 vx_anim = vx[::20]
@@ -28,5 +28,8 @@ animate_motion(
     x_anim,
     vx_anim,
     tanh_curve,
-    filename="results/animations/tanh.gif"
+    tanh_curve_prime,
+    tanh_curve_second,
+    filename="results/animations/tanh.gif",
+    curve_name="Curva hiperbólica"
 )

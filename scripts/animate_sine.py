@@ -27,5 +27,8 @@ animate_motion(
     x_anim,
     vx_anim,
     sine_curve,
-    filename="results/animations/sine.gif"
+    sine_curve_prime,
+    sine_curve_second,
+    filename="results/animations/sine.gif",
+    curve_name="Curva sinusoidal"
 )

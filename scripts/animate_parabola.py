@@ -27,5 +27,8 @@ animate_motion(
     x_anim,
     vx_anim,
     parabola_curve,
-    filename="results/animations/parabola.gif"
+    parabola_curve_prime,
+    parabola_curve_second,
+    filename="results/animations/parabola.gif",
+    curve_name="Parábola"
 )
